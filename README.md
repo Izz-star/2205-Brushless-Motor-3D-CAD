@@ -3,7 +3,7 @@
 
 A 3D CAD design of a 2205-class Brushless DC (BLDC) motor prototype, developed using **Autodesk Fusion 360**. This project focuses on the mechanical design of the rotor bell, stator, motor shaft, and end cap.
 
-![2205 Brushless Motor Prototype](preview.png)
+![2205 Brushless Motor Prototype](Preview.png)
 
 ## Software & Tools
 
