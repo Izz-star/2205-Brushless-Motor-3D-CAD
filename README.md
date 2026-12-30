@@ -136,13 +136,6 @@ The design process focuses on dimensional consistency, component alignment, mech
 
 ---
 
-## 📁 Files
-
-| File | Description |
-|---|---|
-| [brushless-rotor.stl](Fullassembly.stl) | Full assembly of motor |
-| [preview.png](Preview.png) | Main CAD model preview |
-
 <!-- Add these entries after uploading the corresponding files:
 | [model/brushless-motor.step](model/brushless-motor.step) | STEP file for CAD interoperability |
 | [model/brushless-motor.f3d](model/brushless-motor.f3d) | Original Autodesk Fusion 360 project |
