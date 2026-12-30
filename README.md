@@ -140,8 +140,8 @@ The design process focuses on dimensional consistency, component alignment, mech
 
 | File | Description |
 |---|---|
-| [brushless-rotor.stl](brushless-rotor.stl) | STL mesh of the rotor model |
-| [preview.png](preview.png) | Main CAD model preview |
+| [brushless-rotor.stl](Fullassembly.stl) | Full assembly of motor |
+| [preview.png](Preview.png) | Main CAD model preview |
 
 <!-- Add these entries after uploading the corresponding files:
 | [model/brushless-motor.step](model/brushless-motor.step) | STEP file for CAD interoperability |
