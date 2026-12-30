@@ -134,7 +134,6 @@ The design process focuses on dimensional consistency, component alignment, mech
 - Managing mechanical clearances between rotating and stationary components.
 - Preparing detailed 3D CAD geometry for future manufacturing.
 
----
 
 <!-- Add these entries after uploading the corresponding files:
 | [model/brushless-motor.step](model/brushless-motor.step) | STEP file for CAD interoperability |
